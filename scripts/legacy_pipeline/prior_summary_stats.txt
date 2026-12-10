@@ -1,0 +1,38 @@
+
+== BASE: full blue-blood list, road+neutral, ranked fav vs unranked conf dog
+  2021                                 n= 18 ATS 8-9-1 cover  47.1% ROI   -9.6% | SU upsets 4 (22%) ML ROI  +18.6% (n=17) | avg dog +16.6 | p(>=W|52.38%)=0.752
+  2022                                 n= 27 ATS 13-14-0 cover  48.1% ROI   -8.1% | SU upsets 4 (15%) ML ROI  -20.4% (n=27) | avg dog +17.2 | p(>=W|52.38%)=0.737
+  2023                                 n= 38 ATS 18-20-0 cover  47.4% ROI   -9.6% | SU upsets 4 (11%) ML ROI  -62.9% (n=37) | avg dog +16.1 | p(>=W|52.38%)=0.783
+  2024                                 n= 26 ATS 18-8-0 cover  69.2% ROI  +32.2% | SU upsets 8 (31%) ML ROI  +52.1% (n=26) | avg dog +13.0 | p(>=W|52.38%)=0.062
+  2025                                 n= 26 ATS 16-10-0 cover  61.5% ROI  +17.5% | SU upsets 6 (23%) ML ROI  +23.6% (n=25) | avg dog +10.0 | p(>=W|52.38%)=0.231
+  2026                                 n= 20 ATS 10-8-2 cover  55.6% ROI   +5.5% | SU upsets 5 (25%) ML ROI  -23.8% (n=20) | avg dog +11.8 | p(>=W|52.38%)=0.488
+  2022-2026 TOTAL                      n=137 ATS 75-60-2 cover  55.6% ROI   +6.0% | SU upsets 27 (20%) ML ROI  -10.4% (n=135) | avg dog +14.0 | p(>=W|52.38%)=0.257
+  2021-2026 TOTAL                      n=155 ATS 83-69-3 cover  54.6% ROI   +4.2% | SU upsets 31 (20%) ML ROI   -7.2% (n=152) | avg dog +14.3 | p(>=W|52.38%)=0.320
+  2022-26 true road only               n=130 ATS 70-58-2 cover  54.7% ROI   +4.3% | SU upsets 25 (19%) ML ROI  -11.9% (n=128) | avg dog +14.0 | p(>=W|52.38%)=0.333
+  2022-26 neutral only                 n=  7 ATS 5-2-0 cover  71.4% ROI  +36.4% | SU upsets 2 (29%) ML ROI  +16.4% (n=7) | avg dog +13.2 | p(>=W|52.38%)=0.267
+
+== CORE 8 set
+  2021                                 n= 14 ATS 5-8-1 cover  38.5% ROI  -24.7% | SU upsets 1 (7%) ML ROI  -39.7% (n=13) | avg dog +18.5 | p(>=W|52.38%)=0.900
+  2022                                 n= 17 ATS 10-7-0 cover  58.8% ROI  +12.3% | SU upsets 2 (12%) ML ROI  -65.6% (n=17) | avg dog +19.2 | p(>=W|52.38%)=0.388
+  2023                                 n= 26 ATS 14-12-0 cover  53.8% ROI   +2.8% | SU upsets 2 (8%) ML ROI  -74.2% (n=25) | avg dog +17.0 | p(>=W|52.38%)=0.520
+  2024                                 n=  8 ATS 7-1-0 cover  87.5% ROI  +67.0% | SU upsets 3 (38%) ML ROI +143.8% (n=8) | avg dog +18.6 | p(>=W|52.38%)=0.047
+  2025                                 n= 17 ATS 9-8-0 cover  52.9% ROI   +1.1% | SU upsets 1 (6%) ML ROI  -83.4% (n=16) | avg dog +10.5 | p(>=W|52.38%)=0.579
+  2026                                 n= 11 ATS 6-4-1 cover  60.0% ROI  +13.2% | SU upsets 4 (36%) ML ROI   +3.6% (n=11) | avg dog +10.7 | p(>=W|52.38%)=0.437
+  2022-2026 TOTAL                      n= 79 ATS 46-32-1 cover  59.0% ROI  +12.4% | SU upsets 12 (15%) ML ROI  -40.5% (n=77) | avg dog +15.4 | p(>=W|52.38%)=0.146
+  2021-2026 TOTAL                      n= 93 ATS 51-40-2 cover  56.0% ROI   +6.8% | SU upsets 13 (14%) ML ROI  -40.4% (n=90) | avg dog +15.8 | p(>=W|52.38%)=0.276
+  2022-26 true road only               n= 73 ATS 42-30-1 cover  58.3% ROI  +11.2% | SU upsets 11 (15%) ML ROI  -40.7% (n=71) | avg dog +15.5 | p(>=W|52.38%)=0.186
+  2022-26 neutral only                 n=  6 ATS 4-2-0 cover  66.7% ROI  +27.3% | SU upsets 1 (17%) ML ROI  -37.5% (n=6) | avg dog +13.7 | p(>=W|52.38%)=0.389
+
+== PUBLIC FILTER (2024-2026 only, Action Network spread tickets on blue-blood)
+  games in window: 72  with spread ticket %: 71
+  2024-26 all (no filter)              n= 72 ATS 44-26-2 cover  62.9% ROI  +19.4% | SU upsets 19 (26%) ML ROI  +20.7% (n=71) | avg dog +11.6 | p(>=W|52.38%)=0.050
+  spread tix >60%                      n= 38 ATS 23-13-2 cover  63.9% ROI  +20.8% | SU upsets 12 (32%) ML ROI  +62.6% (n=37) | avg dog +13.4 | p(>=W|52.38%)=0.112
+  spread tix >70%                      n= 20 ATS 11-8-1 cover  57.9% ROI  +10.0% | SU upsets 6 (30%) ML ROI +108.2% (n=19) | avg dog +14.8 | p(>=W|52.38%)=0.402
+  spread tix >75%                      n= 10 ATS 5-4-1 cover  55.6% ROI   +5.5% | SU upsets 2 (20%) ML ROI  -35.5% (n=10) | avg dog +12.2 | p(>=W|52.38%)=0.558
+  spread tix >80%                      n=  3 ATS 2-1-0 cover  66.7% ROI  +27.3% | SU upsets 1 (33%) ML ROI  +40.0% (n=3) | avg dog +10.8 | p(>=W|52.38%)=0.536
+  spread tix <=75%                     n= 61 ATS 39-21-1 cover  65.0% ROI  +23.7% | SU upsets 17 (28%) ML ROI  +32.1% (n=60) | avg dog +11.6 | p(>=W|52.38%)=0.033
+  spread tix >75% road only            n= 10 ATS 5-4-1 cover  55.6% ROI   +5.5% | SU upsets 2 (20%) ML ROI  -35.5% (n=10) | avg dog +12.2 | p(>=W|52.38%)=0.558
+  spread tix >75% core8                n=  4 ATS 2-2-0 cover  50.0% ROI   -4.5% | SU upsets 0 (0%) ML ROI -100.0% (n=4) | avg dog +17.8 | p(>=W|52.38%)=0.722
+  ML tix >75%                          n= 68 ATS 43-23-2 cover  65.2% ROI  +23.7% | SU upsets 19 (28%) ML ROI  +27.9% (n=67) | avg dog +11.9 | p(>=W|52.38%)=0.025
+  median bb spread ticket %: 61  share >75%: 10 / 71
+excluded (bb not favored): [('2021', 'Michigan Wolverines', 'Wisconsin Badgers', 2.5), ('2021', 'Auburn Tigers', 'LSU Tigers', 3.0), ('2023', 'Florida Gators', 'Kentucky Wildcats', 1.5), ('2024', 'Oklahoma Sooners', 'Auburn Tigers', 1.5), ('2024', 'Michigan Wolverines', 'Washington Huskies', 1.5), ('2025', 'Oklahoma Sooners', 'Texas Longhorns', 2.5), ('2025', 'Michigan Wolverines', 'USC Trojans', 2.5), ('2026', 'Tennessee Volunteers', 'South Carolina Gamecocks', 2.5)]

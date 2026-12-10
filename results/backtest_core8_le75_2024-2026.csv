@@ -1,0 +1,29 @@
+season,week,date_utc,bb_team,bb_ap_rank,dog_team,bb_spread,dog_line,bb_spread_ticket_pct,bb_score,dog_score,dog_margin,dog_ats,dog_su,pnl_110,line_source,espn_event_id
+2024,5,2024-09-28T23:30Z,Ohio State Buckeyes,3,Michigan State Spartans,-23.5,23.5,60.0,38,7,-31,L,False,-1.0,ESPN/ESPN BET (close),401628498
+2024,6,2024-10-05T20:15Z,Alabama Crimson Tide,1,Vanderbilt Commodores,-22.5,22.5,72.0,35,40,5,W,True,0.9091,ESPN/ESPN BET (close),401628384
+2024,6,2024-10-05T23:30Z,USC Trojans,11,Minnesota Golden Gophers,-9.5,9.5,74.0,17,24,7,W,True,0.9091,ESPN/ESPN BET (close),401628507
+2024,12,2024-11-16T17:00Z,Texas Longhorns,3,Arkansas Razorbacks,-13.5,13.5,68.0,20,10,-10,W,False,0.9091,ESPN/ESPN BET (close),401628419
+2024,12,2024-11-16T17:00Z,Ohio State Buckeyes,2,Northwestern Wildcats,-29.5,29.5,61.0,31,7,-24,W,False,0.9091,ESPN/ESPN BET (close),401628550
+2024,13,2024-11-24T00:30Z,Alabama Crimson Tide,7,Oklahoma Sooners,-14.5,14.5,70.0,3,24,21,W,True,0.9091,ESPN/ESPN BET (close),401628433
+2025,4,2025-09-20T19:30Z,Michigan Wolverines,21,Nebraska Cornhuskers,-1.5,1.5,41.0,30,27,-3,L,False,-1.0,ESPN/ESPN BET (close),401752846
+2025,5,2025-09-27T19:30Z,Ohio State Buckeyes,1,Washington Huskies,-9.5,9.5,47.0,24,6,-18,L,False,-1.0,ESPN/ESPN BET (close),401752852
+2025,6,2025-10-04T19:30Z,Texas Longhorns,9,Florida Gators,-4.5,4.5,50.0,21,29,8,W,True,0.9091,ESPN/ESPN BET (close),401752727
+2025,7,2025-10-11T23:30Z,Georgia Bulldogs,10,Auburn Tigers,-4.5,4.5,42.0,20,10,-10,L,False,-1.0,ESPN/ESPN BET (close),401752731
+2025,8,2025-10-18T16:45Z,Oklahoma Sooners,14,South Carolina Gamecocks,-4.5,4.5,41.0,26,7,-19,L,False,-1.0,ESPN/ESPN BET (close),401752744
+2025,8,2025-10-18T19:30Z,Ohio State Buckeyes,1,Wisconsin Badgers,-24.5,24.5,74.0,34,0,-34,L,False,-1.0,ESPN/ESPN BET (close),401752877
+2025,8,2025-10-18T23:00Z,Texas Longhorns,21,Kentucky Wildcats,-13.5,13.5,37.0,16,13,-3,W,False,0.9091,ESPN/ESPN BET (close),401752743
+2025,9,2025-10-25T19:30Z,Alabama Crimson Tide,4,South Carolina Gamecocks,-12.5,12.5,43.0,29,22,-7,W,False,0.9091,ESPN/ESPN BET (close),401752751
+2025,9,2025-10-25T20:15Z,Texas Longhorns,22,Mississippi State Bulldogs,-8.5,8.5,32.0,45,38,-7,W,False,0.9091,ESPN/ESPN BET (close),401752749
+2025,9,2025-10-25T23:30Z,Michigan Wolverines,25,Michigan State Spartans,-13.5,13.5,43.0,31,20,-11,W,False,0.9091,ESPN/ESPN BET (close),401752881
+2025,10,2025-11-01T23:30Z,USC Trojans,23,Nebraska Cornhuskers,-4.5,4.5,48.0,21,17,-4,W,False,0.9091,ESPN/ESPN BET (close),401752892
+2025,11,2025-11-08T17:00Z,Georgia Bulldogs,5,Mississippi State Bulldogs,-9.5,9.5,38.0,41,21,-20,L,False,-1.0,ESPN/ESPN BET (close),401752762
+2025,11,2025-11-08T18:00Z,Ohio State Buckeyes,1,Purdue Boilermakers,-30.5,30.5,72.0,34,10,-24,W,False,0.9091,ESPN/ESPN BET (close),401752897
+2025,12,2025-11-15T17:00Z,Michigan Wolverines,18,Northwestern Wildcats,-10.5,10.5,43.0,24,22,-2,W,False,0.9091,ESPN/ESPN BET (close),401752905
+2025,13,2025-11-22T21:00Z,Michigan Wolverines,18,Maryland Terrapins,-13.5,13.5,43.0,45,20,-25,L,False,-1.0,ESPN/ESPN BET (close),401752914
+2026,3,2026-09-19T19:30Z,USC Trojans,12,Rutgers Scarlet Knights,-21.0,21.0,47.0,42,35,-7,W,False,0.9091,ESPN/Draft Kings (close),401858457
+2026,6,2026-10-10T23:30Z,USC Trojans,19,Penn State Nittany Lions,-1.5,1.5,71.0,31,23,-8,L,False,-1.0,ESPN/Draft Kings (close),401858485
+2026,8,2026-10-24T23:30Z,USC Trojans,16,Wisconsin Badgers,-1.5,1.5,65.0,7,24,17,W,True,0.9091,ESPN/Draft Kings (close),401858500
+2026,9,2026-10-31T23:30Z,Ohio State Buckeyes,2,USC Trojans,-6.5,6.5,62.0,18,30,12,W,True,0.9091,ESPN/Draft Kings (close),401858509
+2026,12,2026-11-21T17:00Z,Ohio State Buckeyes,16,Nebraska Cornhuskers,-3.5,3.5,73.0,28,31,3,W,True,0.9091,ESPN/Draft Kings (close),401858531
+2026,12,2026-11-22T00:30Z,Georgia Bulldogs,1,South Carolina Gamecocks,-16.5,16.5,67.0,34,6,-28,L,False,-1.0,ESPN/Draft Kings (close),401856753
+2026,13,2026-11-28T00:30Z,Texas Longhorns,5,Texas A&M Aggies,-10.0,10.0,70.0,16,6,-10,P,False,0.0,ESPN/Draft Kings (close),401856756

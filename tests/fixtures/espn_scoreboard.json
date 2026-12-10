@@ -1,0 +1,409 @@
+{
+ "events": [
+  {
+   "id": "1",
+   "date": "2026-09-05T16:00Z",
+   "season": {
+    "year": 2026
+   },
+   "competitions": [
+    {
+     "status": {
+      "type": {
+       "name": "STATUS_SCHEDULED"
+      }
+     },
+     "neutralSite": false,
+     "conferenceCompetition": true,
+     "notes": [],
+     "odds": [
+      {
+       "details": "OSU -10.5",
+       "provider": {
+        "name": "DraftKings"
+       }
+      }
+     ],
+     "competitors": [
+      {
+       "homeAway": "away",
+       "team": {
+        "id": "194",
+        "displayName": "Ohio State Buckeyes",
+        "abbreviation": "OSU"
+       }
+      },
+      {
+       "homeAway": "home",
+       "team": {
+        "id": "275",
+        "displayName": "Wisconsin Badgers",
+        "abbreviation": "WIS"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "date": "2026-09-05T19:00Z",
+   "season": {
+    "year": 2026
+   },
+   "competitions": [
+    {
+     "status": {
+      "type": {
+       "name": "STATUS_SCHEDULED"
+      }
+     },
+     "neutralSite": false,
+     "conferenceCompetition": true,
+     "notes": [],
+     "odds": [
+      {
+       "details": "TEX -7",
+       "provider": {
+        "name": "DraftKings"
+       }
+      }
+     ],
+     "competitors": [
+      {
+       "homeAway": "away",
+       "team": {
+        "id": "251",
+        "displayName": "Texas Longhorns",
+        "abbreviation": "TEX"
+       }
+      },
+      {
+       "homeAway": "home",
+       "team": {
+        "id": "8",
+        "displayName": "Arkansas Razorbacks",
+        "abbreviation": "ARK"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "date": "2026-09-05T20:00Z",
+   "season": {
+    "year": 2026
+   },
+   "competitions": [
+    {
+     "status": {
+      "type": {
+       "name": "STATUS_SCHEDULED"
+      }
+     },
+     "neutralSite": false,
+     "conferenceCompetition": true,
+     "notes": [],
+     "odds": [
+      {
+       "details": "UGA -12",
+       "provider": {
+        "name": "DraftKings"
+       }
+      }
+     ],
+     "competitors": [
+      {
+       "homeAway": "away",
+       "team": {
+        "id": "61",
+        "displayName": "Georgia Bulldogs",
+        "abbreviation": "UGA"
+       }
+      },
+      {
+       "homeAway": "home",
+       "team": {
+        "id": "96",
+        "displayName": "Kentucky Wildcats",
+        "abbreviation": "UK"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "date": "2026-09-05T20:00Z",
+   "season": {
+    "year": 2026
+   },
+   "competitions": [
+    {
+     "status": {
+      "type": {
+       "name": "STATUS_SCHEDULED"
+      }
+     },
+     "neutralSite": false,
+     "conferenceCompetition": false,
+     "notes": [],
+     "odds": [
+      {
+       "details": "ALA -20",
+       "provider": {
+        "name": "DraftKings"
+       }
+      }
+     ],
+     "competitors": [
+      {
+       "homeAway": "away",
+       "team": {
+        "id": "333",
+        "displayName": "Alabama Crimson Tide",
+        "abbreviation": "ALA"
+       }
+      },
+      {
+       "homeAway": "home",
+       "team": {
+        "id": "238",
+        "displayName": "Vanderbilt Commodores",
+        "abbreviation": "VAN"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "date": "2026-09-05T20:00Z",
+   "season": {
+    "year": 2026
+   },
+   "competitions": [
+    {
+     "status": {
+      "type": {
+       "name": "STATUS_SCHEDULED"
+      }
+     },
+     "neutralSite": false,
+     "conferenceCompetition": true,
+     "notes": [],
+     "odds": [
+      {
+       "details": "MSU -2.5",
+       "provider": {
+        "name": "DraftKings"
+       }
+      }
+     ],
+     "competitors": [
+      {
+       "homeAway": "away",
+       "team": {
+        "id": "130",
+        "displayName": "Michigan Wolverines",
+        "abbreviation": "MICH"
+       }
+      },
+      {
+       "homeAway": "home",
+       "team": {
+        "id": "127",
+        "displayName": "Michigan State Spartans",
+        "abbreviation": "MSU"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "date": "2026-09-05T23:00Z",
+   "season": {
+    "year": 2026
+   },
+   "competitions": [
+    {
+     "status": {
+      "type": {
+       "name": "STATUS_SCHEDULED"
+      }
+     },
+     "neutralSite": false,
+     "conferenceCompetition": true,
+     "notes": [],
+     "odds": [
+      {
+       "details": "TEX -7",
+       "provider": {
+        "name": "DraftKings"
+       }
+      }
+     ],
+     "competitors": [
+      {
+       "homeAway": "away",
+       "team": {
+        "id": "8",
+        "displayName": "Arkansas Razorbacks",
+        "abbreviation": "ARK"
+       }
+      },
+      {
+       "homeAway": "home",
+       "team": {
+        "id": "251",
+        "displayName": "Texas Longhorns",
+        "abbreviation": "TEX"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "date": "2026-09-05T23:00Z",
+   "season": {
+    "year": 2026
+   },
+   "competitions": [
+    {
+     "status": {
+      "type": {
+       "name": "STATUS_SCHEDULED"
+      }
+     },
+     "neutralSite": true,
+     "conferenceCompetition": true,
+     "notes": [],
+     "odds": [
+      {
+       "details": "USC -3",
+       "provider": {
+        "name": "DraftKings"
+       }
+      }
+     ],
+     "competitors": [
+      {
+       "homeAway": "away",
+       "team": {
+        "id": "30",
+        "displayName": "USC Trojans",
+        "abbreviation": "USC"
+       }
+      },
+      {
+       "homeAway": "home",
+       "team": {
+        "id": "26",
+        "displayName": "UCLA Bruins",
+        "abbreviation": "UCLA"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "date": "2026-09-05T23:00Z",
+   "season": {
+    "year": 2026
+   },
+   "competitions": [
+    {
+     "status": {
+      "type": {
+       "name": "STATUS_SCHEDULED"
+      }
+     },
+     "neutralSite": false,
+     "conferenceCompetition": true,
+     "notes": [],
+     "odds": [
+      {
+       "details": "LSU -3",
+       "provider": {
+        "name": "DraftKings"
+       }
+      }
+     ],
+     "competitors": [
+      {
+       "homeAway": "away",
+       "team": {
+        "id": "99",
+        "displayName": "LSU Tigers",
+        "abbreviation": "LSU"
+       }
+      },
+      {
+       "homeAway": "home",
+       "team": {
+        "id": "2",
+        "displayName": "Auburn Tigers",
+        "abbreviation": "AUB"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "date": "2026-09-05T23:00Z",
+   "season": {
+    "year": 2026
+   },
+   "competitions": [
+    {
+     "status": {
+      "type": {
+       "name": "STATUS_FINAL"
+      }
+     },
+     "neutralSite": false,
+     "conferenceCompetition": true,
+     "notes": [],
+     "odds": [
+      {
+       "details": "UGA -12",
+       "provider": {
+        "name": "DraftKings"
+       }
+      }
+     ],
+     "competitors": [
+      {
+       "homeAway": "away",
+       "team": {
+        "id": "61",
+        "displayName": "Georgia Bulldogs",
+        "abbreviation": "UGA"
+       }
+      },
+      {
+       "homeAway": "home",
+       "team": {
+        "id": "96",
+        "displayName": "Kentucky Wildcats",
+        "abbreviation": "UK"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "games": [
+  {
+   "start_time": "2026-09-05T16:00:00.000Z",
+   "teams": [
+    {
+     "id": 1,
+     "full_name": "Ohio State Buckeyes"
+    },
+    {
+     "id": 2,
+     "full_name": "Wisconsin Badgers"
+    }
+   ],
+   "markets": {
+    "15": {
+     "event": {
+      "spread": [
+       {
+        "team_id": 1,
+        "value": -10.5,
+        "bet_info": {
+         "tickets": {
+          "percent": 60
+         }
+        }
+       },
+       {
+        "team_id": 2,
+        "value": 10.5,
+        "bet_info": {
+         "tickets": {
+          "percent": 40
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "start_time": "2026-09-05T19:00:00.000Z",
+   "teams": [
+    {
+     "id": 3,
+     "full_name": "Texas Longhorns"
+    },
+    {
+     "id": 4,
+     "full_name": "Arkansas Razorbacks"
+    }
+   ],
+   "markets": {
+    "15": {
+     "event": {
+      "spread": [
+       {
+        "team_id": 3,
+        "value": -7,
+        "bet_info": {
+         "tickets": {
+          "percent": 80
+         }
+        }
+       },
+       {
+        "team_id": 4,
+        "value": 7,
+        "bet_info": {
+         "tickets": {
+          "percent": 20
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "start_time": "2026-09-05T20:00:00.000Z",
+   "teams": [
+    {
+     "id": 5,
+     "full_name": "Georgia Bulldogs"
+    },
+    {
+     "id": 6,
+     "full_name": "Kentucky Wildcats"
+    }
+   ],
+   "markets": {
+    "15": {
+     "event": {
+      "spread": [
+       {
+        "team_id": 5,
+        "value": -12,
+        "bet_info": {
+         "tickets": {
+          "percent": 0
+         }
+        }
+       },
+       {
+        "team_id": 6,
+        "value": 12,
+        "bet_info": {
+         "tickets": {
+          "percent": 0
+         }
+        }
+       }
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

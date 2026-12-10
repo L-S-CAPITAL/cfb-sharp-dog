@@ -1,0 +1,164 @@
+season,week,espn_event_id,date_utc,venue,game_note,bb_team_id,bb_team,bb_abbr,bb_ap_rank,dog_team_id,dog_team,dog_ap_rank,conference_game,bb_spread,line_source,an_bb_spread,bb_score,dog_score,dog_ml_close,bb_ml_close,bb_spread_ticket_pct,bb_ml_ticket_pct
+2021,1,401282789,2021-09-03T00:00Z,road,,194,Ohio State Buckeyes,OSU,4,135,Minnesota Golden Gophers,,True,-14.0,ESPN/consensus (current),,45,31,458,-647,,
+2021,4,401282088,2021-09-25T16:00Z,road,,61,Georgia Bulldogs,UGA,2,238,Vanderbilt Commodores,,True,-36.0,ESPN/consensus (current),,62,0,3300,-10000,,
+2021,4,401282643,2021-09-25T19:35Z,road,,228,Clemson Tigers,CLEM,9,152,NC State Wolfpack,,True,-10.5,ESPN/consensus (current),,21,27,321,-429,,
+2021,5,401282776,2021-10-02T16:00Z,road,,130,Michigan Wolverines,MICH,14,275,Wisconsin Badgers,,True,2.5,ESPN/consensus (current),,38,17,-124,103,,
+2021,5,401282813,2021-10-02T19:30Z,road,,194,Ohio State Buckeyes,OSU,11,164,Rutgers Scarlet Knights,,True,-15.0,ESPN/consensus (current),,52,13,525,-824,,
+2021,5,401287913,2021-10-02T19:30Z,road,,201,Oklahoma Sooners,OU,6,2306,Kansas State Wildcats,,True,-12.5,ESPN/consensus (current),,37,31,355,-473,,
+2021,5,401282091,2021-10-02T22:00Z,road,,57,Florida Gators,FLA,10,96,Kentucky Wildcats,,True,-7.5,ESPN/consensus (current),,13,20,249,-320,,
+2021,5,401282092,2021-10-03T01:00Z,road,,2,Auburn Tigers,AUB,22,99,LSU Tigers,,True,3.0,ESPN/consensus (current),,24,19,-153,129,,
+2021,6,401282778,2021-10-09T23:30Z,road,,130,Michigan Wolverines,MICH,9,158,Nebraska Cornhuskers,,True,-2.5,ESPN/consensus (current),,32,29,113,-135,,
+2021,6,401282103,2021-10-10T00:00Z,road,,333,Alabama Crimson Tide,ALA,1,245,Texas A&M Aggies,,True,-18.5,ESPN/consensus (current),,38,41,684,-1099,,
+2021,7,401282106,2021-10-16T16:00Z,road,,57,Florida Gators,FLA,20,99,LSU Tigers,,True,-12.5,ESPN/consensus (current),,42,49,363,-505,,
+2021,7,401282107,2021-10-16T23:00Z,road,,333,Alabama Crimson Tide,ALA,5,344,Mississippi State Bulldogs,,True,-17.5,ESPN/consensus (current),,49,9,623,-982,,
+2021,8,401287926,2021-10-23T16:00Z,road,,201,Oklahoma Sooners,OU,3,2305,Kansas Jayhawks,,True,-38.5,ESPN/consensus (current),,35,23,,,,
+2021,8,401282730,2021-10-23T23:30Z,road,,194,Ohio State Buckeyes,OSU,5,84,Indiana Hoosiers,,True,-21.0,ESPN/consensus (current),,54,7,836,-1514,,
+2021,9,401282117,2021-10-30T19:30Z,neutral,,61,Georgia Bulldogs,UGA,1,57,Florida Gators,,True,-14.0,ESPN/consensus (current),,34,7,449,-634,,
+2021,10,401282799,2021-11-06T16:00Z,road,,194,Ohio State Buckeyes,OSU,6,158,Nebraska Cornhuskers,,True,-14.0,ESPN/consensus (current),,26,17,463,-656,,
+2021,10,401282768,2021-11-06T19:30Z,road,,213,Penn State Nittany Lions,PSU,22,120,Maryland Terrapins,,True,-10.0,ESPN/consensus (current),,31,14,304,-402,,
+2021,11,401282133,2021-11-13T20:30Z,road,,61,Georgia Bulldogs,UGA,1,2633,Tennessee Volunteers,,True,-19.5,ESPN/consensus (current),,41,17,746,-1245,,
+2021,12,401282770,2021-11-20T20:30Z,road,,130,Michigan Wolverines,MICH,8,120,Maryland Terrapins,,True,-15.5,ESPN/consensus (current),,59,18,500,-744,,
+2021,13,401282146,2021-11-27T20:30Z,road,,333,Alabama Crimson Tide,ALA,3,2,Auburn Tigers,,True,-20.5,ESPN/consensus (current),,24,22,818,-1478,,
+2022,1,401411101,2022-09-06T00:00Z,road,Chick-fil-A Kickoff,228,Clemson Tigers,CLEM,4,59,Georgia Tech Yellow Jackets,,True,-24.5,ESPN/consensus (current),,41,10,1339,-3808,,
+2022,2,401403980,2022-09-10T23:30Z,road,,30,USC Trojans,USC,10,24,Stanford Cardinal,,True,-9.5,ESPN/consensus (current),,41,28,278,-361,,
+2022,3,401403888,2022-09-17T16:00Z,road,,61,Georgia Bulldogs,UGA,1,2579,South Carolina Gamecocks,,True,-25.5,ESPN/consensus (current),,48,7,1410,-4180,,
+2022,4,401404082,2022-09-24T19:30Z,road,,251,Texas Longhorns,TEX,22,2641,Texas Tech Red Raiders,,True,-7.0,ESPN/consensus (current),,34,37,216,-268,,
+2022,4,401404000,2022-09-25T01:30Z,road,,30,USC Trojans,USC,7,204,Oregon State Beavers,,True,-5.5,ESPN/consensus (current),,17,14,190,-234,,
+2022,5,401404086,2022-10-01T16:00Z,road,,201,Oklahoma Sooners,OU,18,2628,TCU Horned Frogs,,True,-5.0,ESPN/consensus (current),,24,55,168,-202,,
+2022,5,401405100,2022-10-01T16:00Z,road,,130,Michigan Wolverines,MICH,4,2294,Iowa Hawkeyes,,True,-10.5,ESPN/consensus (current),,27,14,321,-414,,
+2022,5,401403907,2022-10-01T23:30Z,road,,61,Georgia Bulldogs,UGA,1,142,Missouri Tigers,,True,-30.5,ESPN/consensus (current),,26,22,2000,-10000,,
+2022,6,401405108,2022-10-08T16:00Z,road,,130,Michigan Wolverines,MICH,4,84,Indiana Hoosiers,,True,-23.5,ESPN/consensus (current),,31,10,1117,-2543,,
+2022,6,401405110,2022-10-08T20:00Z,road,,194,Ohio State Buckeyes,OSU,3,127,Michigan State Spartans,,True,-27.0,ESPN/consensus (current),,49,20,1614,-6848,,
+2022,6,401411131,2022-10-08T23:30Z,road,,228,Clemson Tigers,CLEM,5,103,Boston College Eagles,,True,-21.0,ESPN/consensus (current),,31,3,843,-1526,,
+2022,7,401411138,2022-10-15T23:30Z,road,,228,Clemson Tigers,CLEM,4,52,Florida State Seminoles,,True,-4.5,ESPN/consensus (current),,34,28,167,-202,,
+2022,9,401403928,2022-10-29T19:30Z,neutral,,61,Georgia Bulldogs,UGA,1,57,Florida Gators,,True,-23.0,ESPN/consensus (current),,42,20,1128,-2603,,
+2022,9,401404022,2022-10-29T23:00Z,road,,30,USC Trojans,USC,10,12,Arizona Wildcats,,True,-14.0,ESPN/consensus (current),,45,37,418,-572,,
+2022,10,401405129,2022-11-05T16:00Z,road,,194,Ohio State Buckeyes,OSU,2,77,Northwestern Wildcats,,True,-37.5,ESPN/consensus (current),,21,7,2500,-10000,,
+2022,10,401405132,2022-11-05T19:30Z,road,,213,Penn State Nittany Lions,PSU,16,84,Indiana Hoosiers,,True,-13.5,ESPN/consensus (current),,45,14,411,-563,,
+2022,10,401405133,2022-11-05T23:30Z,road,,130,Michigan Wolverines,MICH,4,164,Rutgers Scarlet Knights,,True,-26.5,ESPN/consensus (current),,52,17,1800,-10000,,
+2022,11,401403939,2022-11-12T17:00Z,road,,99,LSU Tigers,LSU,7,8,Arkansas Razorbacks,,True,-3.5,ESPN/consensus (current),,13,10,163,-195,,
+2022,11,401403944,2022-11-13T00:00Z,road,,61,Georgia Bulldogs,UGA,1,344,Mississippi State Bulldogs,,True,-16.5,ESPN/consensus (current),,45,19,552,-829,,
+2022,11,401411162,2022-11-13T01:00Z,road,,52,Florida State Seminoles,FSU,25,183,Syracuse Orange,,True,-7.0,ESPN/consensus (current),,38,3,233,-293,,
+2022,12,401403949,2022-11-19T20:30Z,road,,61,Georgia Bulldogs,UGA,1,96,Kentucky Wildcats,,True,-22.5,ESPN/consensus (current),,16,6,1059,-2081,,
+2022,12,401405144,2022-11-19T20:30Z,road,,194,Ohio State Buckeyes,OSU,2,120,Maryland Terrapins,,True,-26.0,ESPN/consensus (current),,43,30,1700,-6681,,
+2022,12,401405147,2022-11-19T20:30Z,road,,213,Penn State Nittany Lions,PSU,11,164,Rutgers Scarlet Knights,,True,-18.5,ESPN/consensus (current),,55,10,698,-1170,,
+2022,12,401403953,2022-11-20T00:00Z,road,,2633,Tennessee Volunteers,TENN,5,2579,South Carolina Gamecocks,,True,-22.5,ESPN/consensus (current),,38,63,1065,-2192,,
+2022,13,401403963,2022-11-27T00:00Z,road,,99,LSU Tigers,LSU,6,245,Texas A&M Aggies,,True,-10.0,ESPN/consensus (current),,23,38,299,-381,,
+2022,13,401403964,2022-11-27T00:30Z,road,,2633,Tennessee Volunteers,TENN,9,238,Vanderbilt Commodores,,True,-14.0,ESPN/consensus (current),,56,0,392,-520,,
+2022,14,401437031,2022-12-04T01:00Z,neutral,Big Ten Championship Game,130,Michigan Wolverines,MICH,2,2509,Purdue Boilermakers,,True,-16.0,ESPN/consensus (current),,43,22,550,-822,,
+2023,1,401520156,2023-09-02T19:30Z,road,,194,Ohio State Buckeyes,OSU,3,84,Indiana Hoosiers,,True,-27.5,ESPN/consensus (current),,23,3,2000,-8889,,
+2023,1,401525468,2023-09-05T00:00Z,road,,228,Clemson Tigers,CLEM,9,150,Duke Blue Devils,,True,-12.5,ESPN/consensus (current),,7,28,365,-491,,
+2023,3,401520226,2023-09-16T16:00Z,road,,213,Penn State Nittany Lions,PSU,7,356,Illinois Fighting Illini,,True,-14.0,ESPN/DraftKings (current),,30,13,425,-575,,
+2023,3,401520235,2023-09-16T16:00Z,road,,99,LSU Tigers,LSU,14,344,Mississippi State Bulldogs,,True,-9.5,ESPN/DraftKings (current),,41,14,295,-375,,
+2023,3,401525500,2023-09-16T16:00Z,road,,52,Florida State Seminoles,FSU,3,103,Boston College Eagles,,True,-26.0,ESPN/DraftKings (current),,31,29,1300,-2800,,
+2023,3,401520224,2023-09-16T23:00Z,road,,2633,Tennessee Volunteers,TENN,11,57,Florida Gators,,True,-4.5,ESPN/DraftKings (current),,16,29,164,-198,,
+2023,4,401525507,2023-09-23T16:00Z,road,,52,Florida State Seminoles,FSU,4,228,Clemson Tigers,,True,-1.5,ESPN/DraftKings (current),,31,24,102,-122,,
+2023,4,401525845,2023-09-23T16:00Z,road,,201,Oklahoma Sooners,OU,16,2132,Cincinnati Bearcats,,True,-13.5,ESPN/DraftKings (current),,20,6,390,-520,,
+2023,4,401525844,2023-09-23T23:30Z,road,,251,Texas Longhorns,TEX,3,239,Baylor Bears,,True,-17.5,ESPN/DraftKings (current),,38,6,575,-850,,
+2023,4,401524014,2023-09-24T02:45Z,road,,30,USC Trojans,USC,5,9,Arizona State Sun Devils,,True,-34.5,ESPN/DraftKings (current),,42,28,3000,-10000,,
+2023,5,401520282,2023-09-30T16:00Z,road,,57,Florida Gators,FLA,22,96,Kentucky Wildcats,,True,1.5,ESPN/DraftKings (current),,14,33,-122,102,,
+2023,5,401520287,2023-09-30T16:00Z,road,,213,Penn State Nittany Lions,PSU,6,77,Northwestern Wildcats,,True,-27.0,ESPN/DraftKings (current),,41,13,1600,-4000,,
+2023,5,401524023,2023-09-30T16:00Z,road,,30,USC Trojans,USC,8,38,Colorado Buffaloes,,True,-22.0,ESPN/DraftKings (current),,48,41,900,-1600,,
+2023,5,401520280,2023-09-30T19:30Z,road,,61,Georgia Bulldogs,UGA,1,2,Auburn Tigers,,True,-14.0,ESPN/DraftKings (current),,27,20,440,-600,,
+2023,5,401520286,2023-09-30T19:30Z,road,,130,Michigan Wolverines,MICH,2,158,Nebraska Cornhuskers,,True,-17.5,ESPN/DraftKings (current),,45,7,625,-950,,
+2023,5,401520285,2023-10-01T01:00Z,road,,333,Alabama Crimson Tide,ALA,12,344,Mississippi State Bulldogs,,True,-16.5,ESPN/DraftKings (current),,40,17,600,-900,,
+2023,6,401520310,2023-10-07T19:30Z,road,,333,Alabama Crimson Tide,ALA,11,245,Texas A&M Aggies,,True,-2.5,ESPN/DraftKings (current),,26,20,110,-130,,
+2023,6,401520303,2023-10-07T23:30Z,road,,130,Michigan Wolverines,MICH,2,135,Minnesota Golden Gophers,,True,-19.0,ESPN/DraftKings (current),,52,10,800,-1350,,
+2023,7,401520323,2023-10-14T16:00Z,road,,194,Ohio State Buckeyes,OSU,3,2509,Purdue Boilermakers,,True,-17.0,ESPN/DraftKings (close),,41,7,650.0,-1000.0,,
+2023,7,401520327,2023-10-14T16:00Z,road,,61,Georgia Bulldogs,UGA,1,238,Vanderbilt Commodores,,True,-32.5,ESPN/DraftKings (close),,37,20,,,,
+2023,8,401525869,2023-10-21T20:00Z,road,,251,Texas Longhorns,TEX,8,248,Houston Cougars,,True,-24.0,ESPN/DraftKings (close),,31,24,1300.0,-2800.0,,
+2023,8,401520340,2023-10-21T23:30Z,road,,130,Michigan Wolverines,MICH,2,127,Michigan State Spartans,,True,-25.5,ESPN/DraftKings (close),,49,0,1700.0,-4500.0,,
+2023,9,401525536,2023-10-28T16:00Z,road,,52,Florida State Seminoles,FSU,4,154,Wake Forest Demon Deacons,,True,-20.5,ESPN/DraftKings (close),,41,16,850.0,-1450.0,,
+2023,9,401525874,2023-10-28T16:00Z,road,,201,Oklahoma Sooners,OU,6,2305,Kansas Jayhawks,,True,-7.5,ESPN/DraftKings (close),,33,38,250.0,-310.0,,
+2023,9,401520352,2023-10-28T19:30Z,neutral,,61,Georgia Bulldogs,UGA,1,57,Florida Gators,,True,-14.5,ESPN/DraftKings (close),,43,20,425.0,-575.0,,
+2023,9,401524041,2023-10-28T20:00Z,road,,30,USC Trojans,USC,24,25,California Golden Bears,,True,-10.0,ESPN/DraftKings (close),,50,49,320.0,-410.0,,
+2023,9,401520353,2023-10-28T23:00Z,road,,2633,Tennessee Volunteers,TENN,21,96,Kentucky Wildcats,,True,-4.0,ESPN/DraftKings (close),,33,27,154.0,-185.0,,
+2023,9,401520360,2023-10-28T23:30Z,road,,194,Ohio State Buckeyes,OSU,3,275,Wisconsin Badgers,,True,-14.5,ESPN/DraftKings (close),,24,10,500.0,-700.0,,
+2023,10,401520375,2023-11-04T16:00Z,road,,194,Ohio State Buckeyes,OSU,3,164,Rutgers Scarlet Knights,,True,-18.5,ESPN/ESPN BET (close),,35,16,700.0,-1100.0,,
+2023,10,401520367,2023-11-04T19:30Z,road,,213,Penn State Nittany Lions,PSU,9,120,Maryland Terrapins,,True,-7.5,ESPN/DraftKings (close),,51,15,245.0,-305.0,,
+2023,10,401525541,2023-11-04T19:30Z,road,,52,Florida State Seminoles,FSU,4,221,Pittsburgh Panthers,,True,-21.0,ESPN/DraftKings (close),,24,7,800.0,-1350.0,,
+2023,10,401525883,2023-11-04T19:30Z,road,,201,Oklahoma Sooners,OU,10,197,Oklahoma State Cowboys,,True,-6.0,ESPN/DraftKings (close),,24,27,195.0,-238.0,,
+2023,11,401520386,2023-11-11T17:00Z,road,,333,Alabama Crimson Tide,ALA,8,96,Kentucky Wildcats,,True,-11.0,ESPN/DraftKings (close),,49,21,330.0,-425.0,,
+2023,11,401525891,2023-11-12T00:30Z,road,,251,Texas Longhorns,TEX,7,2628,TCU Horned Frogs,,True,-13.0,ESPN/DraftKings (close),,29,26,410.0,-550.0,,
+2023,12,401520410,2023-11-18T17:00Z,road,,130,Michigan Wolverines,MICH,2,120,Maryland Terrapins,,True,-18.0,ESPN/DraftKings (close),,31,24,600.0,-900.0,,
+2023,12,401525893,2023-11-18T17:00Z,road,,201,Oklahoma Sooners,OU,14,252,BYU Cougars,,True,-25.0,ESPN/DraftKings (close),,31,24,1300.0,-2800.0,,
+2023,12,401525895,2023-11-19T01:00Z,road,,251,Texas Longhorns,TEX,7,66,Iowa State Cyclones,,True,-7.0,ESPN/DraftKings (close),,26,16,230.0,-285.0,,
+2023,13,401520435,2023-11-25T00:30Z,road,,213,Penn State Nittany Lions,PSU,11,127,Michigan State Spartans,,True,-22.5,ESPN/DraftKings (close),,42,0,1200.0,-2400.0,,
+2023,13,401520427,2023-11-25T20:30Z,road,,333,Alabama Crimson Tide,ALA,8,2,Auburn Tigers,,True,-13.5,ESPN/DraftKings (close),,27,24,425.0,-575.0,,
+2024,1,401635525,2024-08-24T16:00Z,neutral,Aer Lingus College Football Classic,52,Florida State Seminoles,FSU,10,59,Georgia Tech Yellow Jackets,,True,-10.5,ESPN/ESPN BET (close),-10.5,21,24,340.0,-425.0,64,91
+2024,3,401628359,2024-09-14T16:00Z,road,,99,LSU Tigers,LSU,16,2579,South Carolina Gamecocks,,True,-6.5,ESPN/ESPN BET (close),-6.5,36,33,200.0,-240.0,56,87
+2024,3,401628354,2024-09-14T23:30Z,road,,61,Georgia Bulldogs,UGA,1,96,Kentucky Wildcats,,True,-21.5,ESPN/ESPN BET (close),-21.5,13,12,1500.0,-3500.0,80,97
+2024,5,401628375,2024-09-28T19:30Z,road,,201,Oklahoma Sooners,OU,21,2,Auburn Tigers,,True,1.5,ESPN/ESPN BET (close),2,27,21,-125.0,105.0,50,62
+2024,5,401628498,2024-09-28T23:30Z,road,,194,Ohio State Buckeyes,OSU,3,127,Michigan State Spartans,,True,-23.5,ESPN/ESPN BET (close),-23.5,38,7,1500.0,-3500.0,60,92
+2024,6,401628384,2024-10-05T20:15Z,road,,333,Alabama Crimson Tide,ALA,1,238,Vanderbilt Commodores,,True,-22.5,ESPN/ESPN BET (close),-23.5,35,40,1000.0,-1800.0,72,97
+2024,6,401635569,2024-10-05T23:00Z,road,,228,Clemson Tigers,CLEM,15,52,Florida State Seminoles,,True,-16.5,ESPN/ESPN BET (close),-16.5,29,13,550.0,-800.0,82,4
+2024,6,401628379,2024-10-05T23:30Z,road,,2633,Tennessee Volunteers,TENN,4,8,Arkansas Razorbacks,,True,-14.5,ESPN/ESPN BET (close),-14,14,19,400.0,-525.0,58,96
+2024,6,401628505,2024-10-05T23:30Z,road,,130,Michigan Wolverines,MICH,10,264,Washington Huskies,,True,1.5,ESPN/ESPN BET (close),1.5,17,27,-125.0,105.0,59,45
+2024,6,401628507,2024-10-05T23:30Z,road,,30,USC Trojans,USC,11,135,Minnesota Golden Gophers,,True,-9.5,ESPN/ESPN BET (close),-8.5,17,24,250.0,-300.0,74,89
+2024,6,401635568,2024-10-06T02:30Z,road,,2390,Miami Hurricanes,MIA,8,25,California Golden Bears,,True,-8.5,ESPN/ESPN BET (close),-10,39,38,280.0,-350.0,66,98
+2024,7,401635576,2024-10-12T16:00Z,road,,228,Clemson Tigers,CLEM,10,154,Wake Forest Demon Deacons,,True,-21.5,ESPN/ESPN BET (close),-21,49,14,750.0,-1200.0,66,94
+2024,7,401628516,2024-10-12T19:30Z,road,,213,Penn State Nittany Lions,PSU,4,30,USC Trojans,,True,-3.5,ESPN/ESPN BET (close),-3.5,33,30,145.0,-170.0,65,87
+2024,8,401635589,2024-10-19T16:00Z,road,,2390,Miami Hurricanes,MIA,6,97,Louisville Cardinals,,True,-4.5,ESPN/ESPN BET (close),-4,52,45,160.0,-190.0,65,87
+2024,8,401628392,2024-10-19T23:00Z,road,,99,LSU Tigers,LSU,8,8,Arkansas Razorbacks,,True,-2.5,ESPN/ESPN BET (close),-3,34,10,135.0,-155.0,46,81
+2024,9,401628531,2024-10-26T23:30Z,road,,213,Penn State Nittany Lions,PSU,3,275,Wisconsin Badgers,,True,-6.5,ESPN/ESPN BET (close),-6.5,28,13,175.0,-210.0,65,96
+2024,10,401628408,2024-11-02T19:30Z,neutral,,61,Georgia Bulldogs,UGA,2,57,Florida Gators,,True,-14.5,ESPN/ESPN BET (close),-15,34,20,475.0,-750.0,61,94
+2024,11,401635609,2024-11-09T17:00Z,road,,2390,Miami Hurricanes,MIA,4,59,Georgia Tech Yellow Jackets,,True,-9.5,ESPN/ESPN BET (close),-10.5,23,28,320.0,-425.0,85,91
+2024,11,401635607,2024-11-09T20:35Z,road,,228,Clemson Tigers,CLEM,19,259,Virginia Tech Hokies,,True,-6.5,ESPN/ESPN BET (close),-5.5,24,14,165.0,-195.0,83,94
+2024,12,401628419,2024-11-16T17:00Z,road,,251,Texas Longhorns,TEX,3,8,Arkansas Razorbacks,,True,-13.5,ESPN/ESPN BET (close),-13.5,20,10,425.0,-650.0,68,94
+2024,12,401628550,2024-11-16T17:00Z,road,,194,Ohio State Buckeyes,OSU,2,77,Northwestern Wildcats,,True,-29.5,ESPN/ESPN BET (close),-28,31,7,2000.0,-7500.0,61,92
+2024,12,401635582,2024-11-16T17:00Z,road,,228,Clemson Tigers,CLEM,17,221,Pittsburgh Panthers,,True,-12.5,ESPN/ESPN BET (close),-12,24,20,360.0,-500.0,56,93
+2024,12,401628420,2024-11-16T20:30Z,road,,99,LSU Tigers,LSU,21,57,Florida Gators,,True,-2.5,ESPN/ESPN BET (close),-3,16,27,125.0,-145.0,78,83
+2024,12,401628552,2024-11-16T20:30Z,road,,213,Penn State Nittany Lions,PSU,4,2509,Purdue Boilermakers,,True,-30.5,ESPN/ESPN BET (close),-30.5,49,10,2500.0,-10000.0,72,98
+2024,13,401628559,2024-11-23T20:30Z,road,,213,Penn State Nittany Lions,PSU,4,135,Minnesota Golden Gophers,,True,-11.5,ESPN/ESPN BET (close),-12,26,25,340.0,-450.0,51,95
+2024,13,401628433,2024-11-24T00:30Z,road,,333,Alabama Crimson Tide,ALA,7,201,Oklahoma Sooners,,True,-14.5,ESPN/ESPN BET (close),-14,3,24,400.0,-600.0,70,93
+2024,14,401628446,2024-11-30T17:00Z,road,,2633,Tennessee Volunteers,TENN,7,238,Vanderbilt Commodores,,True,-9.5,ESPN/ESPN BET (close),-10,36,23,260.0,-320.0,34,93
+2024,14,401635623,2024-11-30T20:30Z,road,,2390,Miami Hurricanes,MIA,8,183,Syracuse Orange,,True,-12.5,ESPN/ESPN BET (close),-12.5,38,42,320.0,-425.0,40,94
+2025,3,401754623,2025-09-13T16:00Z,road,,228,Clemson Tigers,CLEM,12,59,Georgia Tech Yellow Jackets,,True,-2.5,ESPN/ESPN BET (close),-3,21,24,130.0,-150.0,63,91
+2025,4,401752846,2025-09-20T19:30Z,road,,130,Michigan Wolverines,MICH,21,158,Nebraska Cornhuskers,,True,-1.5,ESPN/ESPN BET (close),-1.5,30,27,100.0,-120.0,41,69
+2025,5,401754543,2025-09-26T23:00Z,road,,52,Florida State Seminoles,FSU,8,258,Virginia Cavaliers,,True,-6.5,ESPN/ESPN BET (close),-7,38,46,225.0,-275.0,54,94
+2025,5,401752852,2025-09-27T19:30Z,road,,194,Ohio State Buckeyes,OSU,1,264,Washington Huskies,,True,-9.5,ESPN/ESPN BET (close),-9.5,24,6,290.0,-380.0,47,98
+2025,5,401752720,2025-09-27T20:15Z,road,,2633,Tennessee Volunteers,TENN,15,344,Mississippi State Bulldogs,,True,-7.5,ESPN/ESPN BET (close),-7.5,41,34,240.0,-290.0,52,96
+2025,6,401752727,2025-10-04T19:30Z,road,,251,Texas Longhorns,TEX,9,57,Florida Gators,,True,-4.5,ESPN/ESPN BET (close),-4.5,21,29,165.0,-195.0,50,95
+2025,6,401752855,2025-10-04T19:30Z,road,,213,Penn State Nittany Lions,PSU,7,26,UCLA Bruins,,True,-24.5,ESPN/ESPN BET (close),-24.5,37,42,1500.0,-5000.0,74,98
+2025,7,401752736,2025-10-11T19:30Z,neutral,Allstate Red River Rivalry,201,Oklahoma Sooners,OU,6,251,Texas Longhorns,,True,2.5,ESPN/ESPN BET (close),2.5,6,23,-145.0,125.0,57,57
+2025,7,401752731,2025-10-11T23:30Z,road,,61,Georgia Bulldogs,UGA,10,2,Auburn Tigers,,True,-4.5,ESPN/ESPN BET (close),-4.5,20,10,170.0,-200.0,42,92
+2025,7,401752868,2025-10-11T23:30Z,road,,130,Michigan Wolverines,MICH,15,30,USC Trojans,,True,2.5,ESPN/ESPN BET (close),3,13,31,-145.0,125.0,35,47
+2025,8,401752872,2025-10-18T00:00Z,road,,158,Nebraska Cornhuskers,NEB,25,135,Minnesota Golden Gophers,,True,-6.5,ESPN/ESPN BET (close),-6.5,6,24,200.0,-240.0,48,88
+2025,8,401752744,2025-10-18T16:45Z,road,,201,Oklahoma Sooners,OU,14,2579,South Carolina Gamecocks,,True,-4.5,ESPN/ESPN BET (close),-4.5,26,7,170.0,-200.0,41,88
+2025,8,401752877,2025-10-18T19:30Z,road,,194,Ohio State Buckeyes,OSU,1,275,Wisconsin Badgers,,True,-24.5,ESPN/ESPN BET (close),-24.5,34,0,,,74,98
+2025,8,401752743,2025-10-18T23:00Z,road,,251,Texas Longhorns,TEX,21,96,Kentucky Wildcats,,True,-13.5,ESPN/ESPN BET (close),-12.5,16,13,425.0,-650.0,37,98
+2025,9,401752751,2025-10-25T19:30Z,road,,333,Alabama Crimson Tide,ALA,4,2579,South Carolina Gamecocks,,True,-12.5,ESPN/ESPN BET (close),-12.5,29,22,380.0,-550.0,43,98
+2025,9,401752749,2025-10-25T20:15Z,road,,251,Texas Longhorns,TEX,22,344,Mississippi State Bulldogs,,True,-8.5,ESPN/ESPN BET (close),-7.5,45,38,270.0,-340.0,32,90
+2025,9,401752881,2025-10-25T23:30Z,road,,130,Michigan Wolverines,MICH,25,127,Michigan State Spartans,,True,-13.5,ESPN/ESPN BET (close),-13.5,31,20,400.0,-600.0,43,97
+2025,9,401752747,2025-10-25T23:45Z,road,,2633,Tennessee Volunteers,TENN,17,96,Kentucky Wildcats,,True,-7.5,ESPN/ESPN BET (close),-7.5,56,34,240.0,-290.0,51,97
+2025,10,401754581,2025-11-01T16:00Z,road,,2390,Miami Hurricanes,MIA,10,2567,SMU Mustangs,,True,-6.5,ESPN/ESPN BET (close),-8.5,20,26,270.0,-340.0,37,95
+2025,10,401752755,2025-11-01T19:30Z,neutral,,61,Georgia Bulldogs,UGA,5,57,Florida Gators,,True,-6.5,ESPN/ESPN BET (close),-7,24,20,230.0,-280.0,54,96
+2025,10,401752892,2025-11-01T23:30Z,road,,30,USC Trojans,USC,23,158,Nebraska Cornhuskers,,True,-4.5,ESPN/ESPN BET (close),-4.5,21,17,150.0,-175.0,48,82
+2025,11,401752762,2025-11-08T17:00Z,road,,61,Georgia Bulldogs,UGA,5,344,Mississippi State Bulldogs,,True,-9.5,ESPN/ESPN BET (close),-9.5,41,21,300.0,-400.0,38,96
+2025,11,401752897,2025-11-08T18:00Z,road,,194,Ohio State Buckeyes,OSU,1,2509,Purdue Boilermakers,,True,-30.5,ESPN/ESPN BET (close),-29.5,34,10,3000.0,-20000.0,72,98
+2025,12,401752905,2025-11-15T17:00Z,road,,130,Michigan Wolverines,MICH,18,77,Northwestern Wildcats,,True,-10.5,ESPN/ESPN BET (close),-10,24,22,320.0,-425.0,43,97
+2025,13,401754603,2025-11-22T17:00Z,road,,2390,Miami Hurricanes,MIA,14,259,Virginia Tech Hokies,,True,-17.5,ESPN/ESPN BET (close),-18,34,17,600.0,-1000.0,53,96
+2025,13,401752914,2025-11-22T21:00Z,road,,130,Michigan Wolverines,MICH,18,120,Maryland Terrapins,,True,-13.5,ESPN/ESPN BET (close),-14,45,20,475.0,-750.0,43,97
+2025,13,401752775,2025-11-23T00:30Z,road,,2633,Tennessee Volunteers,TENN,20,57,Florida Gators,,True,-3.5,ESPN/ESPN BET (close),-3.5,31,11,150.0,-175.0,43,87
+2025,14,401752784,2025-11-30T00:30Z,road,,333,Alabama Crimson Tide,ALA,10,2,Auburn Tigers,,True,-6.5,ESPN/ESPN BET (close),,27,20,235.0,-277.0,,
+2026,1,401858206,2026-09-05T01:00Z,road,,2390,Miami Hurricanes,MIA,7,24,Stanford Cardinal,,True,-24.5,ESPN/Draft Kings (close),-24.5,45,6,1600.0,-4000.0,65,95
+2026,2,401856674,2026-09-12T19:30Z,road,,333,Alabama Crimson Tide,ALA,12,96,Kentucky Wildcats,,True,-9.5,ESPN/Draft Kings (close),-9.5,45,17,300.0,-380.0,79,98
+2026,3,401858226,2026-09-18T23:30Z,road,,2390,Miami Hurricanes,MIA,5,154,Wake Forest Demon Deacons,,True,-20.5,ESPN/Draft Kings (close),-20,33,20,900.0,-1600.0,48,95
+2026,3,401856686,2026-09-19T16:00Z,road,,61,Georgia Bulldogs,UGA,2,8,Arkansas Razorbacks,,True,-24.5,ESPN/Draft Kings (close),-24.5,45,17,1300.0,-2800.0,76,97
+2026,3,401858457,2026-09-19T19:30Z,road,,30,USC Trojans,USC,12,164,Rutgers Scarlet Knights,,True,-21.0,ESPN/Draft Kings (close),-21.5,42,35,1100.0,-2100.0,47,98
+2026,5,401858249,2026-10-03T23:30Z,road,,2390,Miami Hurricanes,MIA,4,228,Clemson Tigers,,True,-14.0,ESPN/Draft Kings (close),-14,41,13,500.0,-700.0,71,98
+2026,6,401856717,2026-10-10T19:30Z,neutral,,251,Texas Longhorns,TEX,1,201,Oklahoma Sooners,,True,-7.5,ESPN/Draft Kings (close),-7.5,24,27,275.0,-345.0,48,97
+2026,6,401856713,2026-10-10T20:15Z,road,,2633,Tennessee Volunteers,TENN,15,8,Arkansas Razorbacks,,True,-13.5,ESPN/Draft Kings (close),-13.5,24,17,425.0,-575.0,74,99
+2026,6,401856715,2026-10-10T23:00Z,road,,99,LSU Tigers,LSU,10,96,Kentucky Wildcats,,True,-9.5,ESPN/Draft Kings (close),-9.5,34,35,285.0,-360.0,61,97
+2026,6,401858485,2026-10-10T23:30Z,road,,30,USC Trojans,USC,19,213,Penn State Nittany Lions,,True,-1.5,ESPN/Draft Kings (close),1.5,31,23,100.0,-120.0,71,66
+2026,8,401856728,2026-10-24T16:00Z,road,,99,LSU Tigers,LSU,18,2,Auburn Tigers,,True,-7.0,ESPN/Draft Kings (close),-7,38,17,230.0,-285.0,46,88
+2026,8,401856731,2026-10-24T19:30Z,road,,2633,Tennessee Volunteers,TENN,11,2579,South Carolina Gamecocks,,True,2.5,ESPN/Draft Kings (close),2.5,24,27,-135.0,114.0,77,71
+2026,8,401858500,2026-10-24T23:30Z,road,,30,USC Trojans,USC,16,275,Wisconsin Badgers,,True,-1.5,ESPN/Draft Kings (close),-2.5,7,24,105.0,-125.0,65,88
+2026,9,401858282,2026-10-31T23:30Z,road,,2390,Miami Hurricanes,MIA,1,153,North Carolina Tar Heels,,True,-13.5,ESPN/Draft Kings (close),-13.5,38,35,400.0,-535.0,64,97
+2026,9,401858509,2026-10-31T23:30Z,road,,194,Ohio State Buckeyes,OSU,2,30,USC Trojans,,True,-6.5,ESPN/Draft Kings (close),-6.5,18,30,200.0,-245.0,62,93
+2026,11,401856889,2026-11-14T17:45Z,road,,333,Alabama Crimson Tide,ALA,7,238,Vanderbilt Commodores,,True,-15.5,ESPN/Draft Kings (close),-15.5,21,6,550.0,-800.0,80,99
+2026,11,401856888,2026-11-14T20:00Z,road,,2633,Tennessee Volunteers,TENN,9,245,Texas A&M Aggies,,True,-1.5,ESPN/Draft Kings (close),-1.5,22,7,-105.0,-115.0,78,86
+2026,12,401858531,2026-11-21T17:00Z,road,,194,Ohio State Buckeyes,OSU,16,158,Nebraska Cornhuskers,,True,-3.5,ESPN/Draft Kings (close),-3.5,28,31,160.0,-192.0,73,94
+2026,12,401856753,2026-11-22T00:30Z,road,,61,Georgia Bulldogs,UGA,1,2579,South Carolina Gamecocks,,True,-16.5,ESPN/Draft Kings (close),-16,34,6,550.0,-800.0,67,98
+2026,13,401856756,2026-11-28T00:30Z,road,,251,Texas Longhorns,TEX,5,245,Texas A&M Aggies,,True,-10.0,ESPN/Draft Kings (close),-10,16,6,320.0,-410.0,70,96
+2026,13,401856765,2026-11-29T00:00Z,road,,2633,Tennessee Volunteers,TENN,7,238,Vanderbilt Commodores,,True,-14.0,ESPN/Draft Kings (close),-14,26,12,455.0,-625.0,78,99

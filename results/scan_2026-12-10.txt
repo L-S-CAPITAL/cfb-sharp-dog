@@ -1,0 +1,8 @@
+scan 2026-12-10 +10d | teams: Alabama, Ohio State, Michigan, Texas, Oklahoma, USC, Notre Dame, Georgia | tickets <= 75%
+QUALIFYING (0):
+  none
+CANDIDATES, ticket filter pending (0):
+  none
+All team-set games in window and why they do/don't qualify:
+  2026-12-18 Alabama Crimson Tide vs(N) Cincinnati Bearcats [FAIL] not a true road game (neutral); not a same-conference game | Union Home Mortgage Gasparilla Bowl
+  2026-12-19 Texas Longhorns vs Boise State Broncos [FAIL] not a true road game (home); dog is ranked (#21); not a same-conference game | College Football Playoff First Round Game

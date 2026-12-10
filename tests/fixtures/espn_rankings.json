@@ -1,0 +1,51 @@
+{
+ "rankings": [
+  {
+   "name": "AP Top 25",
+   "ranks": [
+    {
+     "current": 1,
+     "team": {
+      "id": "61"
+     }
+    },
+    {
+     "current": 2,
+     "team": {
+      "id": "194"
+     }
+    },
+    {
+     "current": 3,
+     "team": {
+      "id": "251"
+     }
+    },
+    {
+     "current": 4,
+     "team": {
+      "id": "130"
+     }
+    },
+    {
+     "current": 5,
+     "team": {
+      "id": "30"
+     }
+    },
+    {
+     "current": 6,
+     "team": {
+      "id": "99"
+     }
+    },
+    {
+     "current": 7,
+     "team": {
+      "id": "333"
+     }
+    }
+   ]
+  }
+ ]
+}

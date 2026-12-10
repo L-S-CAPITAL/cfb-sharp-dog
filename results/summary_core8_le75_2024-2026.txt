@@ -1,0 +1,16 @@
+cfb-sharp-dog backtest | bet: unranked conference dog ATS at -110 | true road games only
+teams: Alabama, Ohio State, Michigan, Texas, Oklahoma, USC, Notre Dame, Georgia
+
+== core8 <= 75% spread tickets, seasons 2024-2026
+  2024        n=  6  ATS 5-1-0  cover  83.3%  ROI  +59.1%  p=0.133
+  2025        n= 15  ATS 8-7-0  cover  53.3%  ROI   +1.8%  p=0.574
+  2026        n=  7  ATS 4-2-1  cover  66.7%  ROI  +23.4%  p=0.389
+  TOTAL       n= 28  ATS 17-10-1  cover  63.0%  ROI  +19.5%  p=0.182  | dog outright wins 7
+  (excluded: 4 games with spread tickets above the cap; 1 otherwise-qualifying games with no ticket data)
+
+== COMPARISON all17 <= 75% spread tickets, seasons 2024-2026
+  2024        n= 19  ATS 12-7-0  cover  63.2%  ROI  +20.6%  p=0.240
+  2025        n= 24  ATS 15-9-0  cover  62.5%  ROI  +19.3%  p=0.216
+  2026        n= 14  ATS 8-5-1  cover  61.5%  ROI  +16.2%  p=0.353
+  TOTAL       n= 57  ATS 35-21-1  cover  62.5%  ROI  +19.0%  p=0.083  | dog outright wins 15
+  (excluded: 10 games with spread tickets above the cap; 1 otherwise-qualifying games with no ticket data)

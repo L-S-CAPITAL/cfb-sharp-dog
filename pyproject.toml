@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cfb-sharp-dog"
+version = "0.1.0"
+description = "College football 'sharp dog' signal: back the unranked conference underdog ATS when a ranked core blue-blood is a road favourite and <=75% of spread tickets are on the blue-blood."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+cfb-sharp-dog = "cfb_sharp_dog.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
